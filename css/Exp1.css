@@ -1,0 +1,147 @@
+/* body { */
+/* 	background-color: orange; */
+/* } */
+/**/
+/* .container { */
+/* 	margin-top: 50px; */
+/* 	background-color: white; */
+/* } */
+/**/
+/* h1 { */
+/* 	text-align: center; */
+/* 	padding-top: 20px; */
+/* 	padding-bottom: 30px; */
+/* } */
+/**/
+/* label { */
+/* 	display: inline-block; */
+/* 	width: 100px; */
+/* 	font-weight: bold; */
+/* } */
+/**/
+/* .party { */
+/* 	margin-left: 100px; */
+/* } */
+/**/
+/* form { */
+/* 	border: solid 2px; */
+/* 	padding: 20px; */
+/* 	width: 300px; */
+/* 	margin: 0 auto; */
+/* 	margin-bottom: 20px; */
+/* } */
+/**/
+/* .voteButton { */
+/* 	margin-left: 111px; */
+/* 	padding: 10px; */
+/* } */
+/**/
+/* input["type = 'text'"], */
+/* input["type = 'date'"], */
+/* input["type = 'number'"] {} */
+/**/
+/**/
+/* .result { */
+/* 	padding-top: 10px; */
+/* 	width: 200px; */
+/* 	margin-left: 100px; */
+/* } */
+
+
+
+body {
+	margin: 0;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: #333;
+	background-color: #ffffff;
+}
+
+.container {
+	width: 100%;
+	max-width: 380px;
+	padding: 20px;
+}
+
+h1 {
+	font-size: 24px;
+	font-weight: 700;
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+.form-group {
+	margin-bottom: 24px;
+}
+
+label {
+	display: block;
+	margin-bottom: 8px;
+	font-size: 14px;
+	font-weight: 500;
+	color: #666;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="date"] {
+	width: 100%;
+	padding: 12px 0;
+	border: none;
+	border-bottom: 1px solid #ddd;
+	background: transparent;
+	font-size: 16px;
+	border-radius: 0;
+	transition: border-color 0.2s;
+	box-sizing: border-box;
+}
+
+input:focus {
+	outline: none;
+	border-bottom: 2px solid #000;
+}
+
+.party-options {
+	margin-top: 10px;
+}
+
+.radio-item {
+	display: flex;
+	align-items: center;
+	margin-bottom: 12px;
+	font-size: 16px;
+}
+
+.radio-item input {
+	margin-right: 12px;
+	accent-color: black;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+.voteButton {
+	width: 100%;
+	padding: 16px;
+	background-color: #000;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	margin-top: 20px;
+	transition: opacity 0.2s;
+}
+
+.voteButton:hover {
+	opacity: 0.8;
+}
+
+.result {
+	text-align: center;
+	margin-top: 20px;
+	font-size: 14px;
+	color: #555;
+}

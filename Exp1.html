@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Voting System</title>
+	<link href="css/Exp1.css" rel="stylesheet">
+</head>
+
+<body>
+
+	<div class="container">
+		<h1>Voting System</h1>
+
+		<form>
+			<div class="form-group">
+				<label for="name">Name</label>
+				<input type="text" name="Name" id="name">
+			</div>
+
+			<div class="form-group">
+				<label for="dob">Date of Birth</label>
+				<input type="date" name="dob" id="dob">
+			</div>
+
+			<div class="form-group">
+				<label for="phoneNumber">Phone Number</label>
+				<input type="tel" name="phoneNumber" id="phoneNumber" pattern="[6-9][0-9]{9}" required>
+			</div>
+
+			<div class="form-group">
+				<label for="voter_id">Voter ID</label>
+				<input type="text" name="voter_id" id="voter_id">
+			</div>
+
+			<div class="form-group">
+				<label>Select Party</label>
+				<div class="party-options">
+
+					<div class="radio-item">
+						<input type="radio" id="aiadmk" name="party" value="AIADMK">
+						<label for="aiadmk">AIADMK</label>
+					</div>
+
+					<div class="radio-item">
+						<input type="radio" id="dmk" name="party" value="DMK">
+						<label for="dmk">DMK</label>
+					</div>
+
+					<div class="radio-item">
+						<input type="radio" id="ntk" name="party" value="NTK">
+						<label for="ntk">NTK</label>
+					</div>
+
+					<div class="radio-item">
+						<input type="radio" id="tvk" name="party" value="TVK">
+						<label for="tvk">TVK</label>
+					</div>
+
+					<div class="radio-item">
+						<input type="radio" id="nota" name="party" value="NOTA">
+						<label for="nota">NOTA</label>
+					</div>
+				</div>
+			</div>
+
+			<button type="button" onclick="Vote()" class="voteButton">Vote</button>
+
+			<div id="Result" class="result"></div>
+		</form>
+	</div>
+
+	<script src="scripts/Exp1.js"></script>
+
+</body>
+
+</html>
