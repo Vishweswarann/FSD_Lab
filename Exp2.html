@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Shopping Cart</title>
+	<link href="css/Exp2.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+	<div class="container">
+		<h1>SHOPPING CART</h1>
+
+		<form>
+			<select id="item">
+				<option selected disabled hidden>Select an item</option>
+				<option value="apple" data-price="100">Apple - ₹100</option>
+				<option value="orange" data-price="120">Orange - ₹120</option>
+				<option value="mango" data-price="70">Mango - ₹70</option>
+				<option value="banana" data-price="40">Banana - ₹40</option>
+				<option value="coconut" data-price="80">Coconut - ₹80</option>
+				<option value="nuts" data-price="200">Nuts - ₹200</option>
+				<option value="lemon" data-price="30">Lemon - ₹40</option>
+			</select>
+
+			<input type="number" name="quantity" id="quantity" placeholder="QUANTITY">
+
+			<button type="button" onclick="addItem()">ADD TO CART</button>
+		</form>
+
+		<div class="result" id="result"></div>
+	</div>
+
+	<script src="scripts/Exp2.js"></script>
+</body>
+
+</html>

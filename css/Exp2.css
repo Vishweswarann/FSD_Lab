@@ -1,0 +1,197 @@
+body {
+	background-color: #ffe8d6;
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 0;
+	padding: 40px;
+}
+
+.container {
+	background-color: white;
+	width: 450px;
+	margin: 0 auto;
+	padding: 30px;
+	border-radius: 10px;
+	box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+h1 {
+	color: #d35400;
+	margin-bottom: 25px;
+	text-align: center;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+}
+
+select {
+	padding: 12px;
+	width: 80%;
+	border: 2px solid #ffb07c;
+	border-radius: 6px;
+	background-color: #fffaf5;
+	font-size: 16px;
+	margin-bottom: 15px;
+	outline: none;
+}
+
+input[type="number"] {
+	padding: 12px;
+	width: 74%;
+	border: 2px solid #cccccc;
+	border-radius: 6px;
+	font-size: 16px;
+	margin-bottom: 20px;
+	outline: none;
+}
+
+button {
+	padding: 12px 30px;
+	background-color: #ff9f43;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+button:hover {
+	background-color: #e67e22;
+}
+
+.result {
+	margin-top: 30px;
+	width: 90%;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.list-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #fafafa;
+	padding: 15px;
+	border-left: 6px solid #ff9f43;
+	border-radius: 4px;
+	box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.total-amount {
+	margin-top: 20px;
+	padding: 15px;
+	background-color: #ff9f43;
+	color: white;
+	font-size: 18px;
+	font-weight: bold;
+	text-align: center;
+	border-radius: 6px;
+	box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.15);
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.remove-icon {
+	color: #e74c3c;
+	font-size: 22px;
+	cursor: pointer;
+	margin-left: 15px;
+}
+
+.remove-icon:hover {
+	color: #c0392b;
+}
+
+
+.order-message {
+	display: none;
+	color: #27ae60;
+	font-weight: bold;
+	text-align: center;
+	margin-top: 15px;
+	font-size: 18px;
+	background-color: #e8f8f5;
+	padding: 10px;
+	border-radius: 6px;
+	border: 1px solid #27ae60;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.list-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #f8f9fa;
+	padding: 16px;
+	border-left: 4px solid #ff9f43;
+	border-radius: 6px;
+}
+
+.item-info {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	/* Pushes the price and trash icon to the right */
+}
+
+.item-qty {
+	font-size: 13px;
+	color: #7f8c8d;
+	margin-top: 4px;
+}
+
+.item-price {
+	font-weight: bold;
+	margin-right: 15px;
+	color: #2c3e50;
+}
+
+
+/* Updated total amount (no longer clickable) */
+.total-amount {
+	margin-top: 15px;
+	padding: 18px;
+	background-color: #2c3e50;
+	color: white;
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+	border-radius: 8px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+/* New Place Order button styling */
+.checkout-btn {
+	margin-top: 15px;
+	background-color: #27ae60;
+	/* A nice green color to indicate 'Go' or 'Success' */
+	color: white;
+	padding: 16px;
+	width: 100%;
+	border: none;
+	border-radius: 8px;
+	font-size: 18px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.checkout-btn:hover {
+	background-color: #219a52;
+	/* Slightly darker green on hover */
+}
+
+.checkout-btn:active {
+	transform: scale(0.98);
+	/* Satisfying click press effect */
+}

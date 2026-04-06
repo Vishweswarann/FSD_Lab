@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shopping-cart-container">
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+    </div>
+
+    <div class="cart-content">
+        <div class="cart-items">
+            
+            <div class="item">
+                <div class="item-details">
+                    <span class="item-name">Wireless Noise-Cancelling Headphones</span>
+                    <span class="item-category">Electronics</span>
+                </div>
+                <div class="item-price">$199.99</div>
+                <div class="item-quantity">
+                    <input type="number" value="1" min="1">
+                </div>
+                <div class="item-total">$199.99</div>
+                <button class="remove-btn">✕</button>
+            </div>
+
+            <div class="item">
+                <div class="item-details">
+                    <span class="item-name">Ergonomic Mouse</span>
+                    <span class="item-category">Accessories</span>
+                </div>
+                <div class="item-price">$49.50</div>
+                <div class="item-quantity">
+                    <input type="number" value="2" min="1">
+                </div>
+                <div class="item-total">$99.00</div>
+                <button class="remove-btn">✕</button>
+            </div>
+
+        </div>
+
+        <div class="cart-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$298.99</span>
+            </div>
+            <div class="summary-row">
+                <span>Estimated Tax</span>
+                <span>$20.93</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span>Free</span>
+            </div>
+            <hr>
+            <div class="summary-row total-row">
+                <span>Total</span>
+                <span>$319.92</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

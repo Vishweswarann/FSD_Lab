@@ -17,27 +17,36 @@
 			<div class="form-group">
 				<label for="name">Name</label>
 				<input type="text" name="Name" id="name">
+                <div id="name-error" class="error-text"></div>
 			</div>
 
 			<div class="form-group">
 				<label for="dob">Date of Birth</label>
 				<input type="date" name="dob" id="dob">
+                <div id="dob-error" class="error-text"></div>
 			</div>
 
 			<div class="form-group">
 				<label for="phoneNumber">Phone Number</label>
 				<input type="tel" name="phoneNumber" id="phoneNumber" pattern="[6-9][0-9]{9}" required>
+                <div id="phone-error" class="error-text"></div>
 			</div>
 
 			<div class="form-group">
 				<label for="voter_id">Voter ID</label>
 				<input type="text" name="voter_id" id="voter_id">
+                <div id="voter-error" class="error-text"></div>
+			</div>
+
+			<div class="form-group">
+				<label for="aadhar">Aadhar</label>
+				<input type="number" name="aadhar" id="aadhar">
+                <div id="aadhar-error" class="error-text"></div>
 			</div>
 
 			<div class="form-group">
 				<label>Select Party</label>
 				<div class="party-options">
-
 					<div class="radio-item">
 						<input type="radio" id="aiadmk" name="party" value="AIADMK">
 						<label for="aiadmk">AIADMK</label>
