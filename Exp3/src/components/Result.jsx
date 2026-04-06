@@ -37,9 +37,10 @@ function Result({ studentDetails }) {
 
 
 	return (
-		<>
-			{tableContent}
-		</>
+		<div className="result-table-container">
+			<h2>Student Details</h2>
+			{studentDetails.length > 0 ? tableContent : <p>No student data available.</p>}
+		</div>
 	)
 }
 

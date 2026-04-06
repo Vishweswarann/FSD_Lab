@@ -39,19 +39,12 @@ function App() {
 
 
 	return (
-		<>
-
+		<div className="app-container">
 			{stepCount == 1 && <PersonalInfo handleNext={handleNext} initialData={draftPersonalDetails} />}
 			{stepCount == 2 && <AcademicBackground handleSubmit={handleSubmit} setStepCount={setStepCount} />}
 
-
-
-
 			<Result studentDetails={studentDetails} />
-
-
-
-		</>
+		</div>
 	)
 }
 

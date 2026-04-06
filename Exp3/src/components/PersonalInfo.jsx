@@ -112,12 +112,9 @@ function PersonalInfo({ handleNext, initialData }) {
 		}
 	}
 
-	function getInputStyle(field) {
-		if (!touched[field]) return {};
-		return {
-			borderColor: errors[field] ? "red" : "green",
-			borderWidth: "2px"
-		};
+	function getInputClassName(field) {
+		if (!touched[field]) return "";
+		return errors[field] ? "input-invalid" : "input-valid";
 	}
 
 	function sendData() {
@@ -159,94 +156,109 @@ function PersonalInfo({ handleNext, initialData }) {
 	}
 
 	return (
-		<>
+		<div className="form-card">
+			<h2>Personal Information</h2>
 			<form>
-				<label htmlFor="">Name </label>
-				<input
-					type="text"
-					name="name"
-					value={name}
-					onChange={(e) => handleChange("name", e.target.value, setName)}
-					onBlur={(e) => handleBlur("name", e.target.value)}
-					style={getInputStyle("name")}
-				/>
-				{touched.name && errors.name && (
-					<div style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>{errors.name}</div>
-				)}
-				<br /><br />
+				<div className="form-group">
+					<label htmlFor="name">Name </label>
+					<input
+						type="text"
+						name="name"
+						id="name"
+						value={name}
+						onChange={(e) => handleChange("name", e.target.value, setName)}
+						onBlur={(e) => handleBlur("name", e.target.value)}
+						className={getInputClassName("name")}
+					/>
+					{touched.name && errors.name && (
+						<div className="error-message">{errors.name}</div>
+					)}
+				</div>
 
-				<label htmlFor="">DOB </label>
-				<input
-					type="date"
-					name="dob"
-					value={dob}
-					onChange={(e) => handleChange("dob", e.target.value, setDob)}
-					onBlur={(e) => handleBlur("dob", e.target.value)}
-					style={getInputStyle("dob")}
-				/>
-				{touched.dob && errors.dob && (
-					<div style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>{errors.dob}</div>
-				)}
-				<br /><br />
+				<div className="form-group">
+					<label htmlFor="dob">DOB </label>
+					<input
+						type="date"
+						name="dob"
+						id="dob"
+						value={dob}
+						onChange={(e) => handleChange("dob", e.target.value, setDob)}
+						onBlur={(e) => handleBlur("dob", e.target.value)}
+						className={getInputClassName("dob")}
+					/>
+					{touched.dob && errors.dob && (
+						<div className="error-message">{errors.dob}</div>
+					)}
+				</div>
 
-				<label htmlFor="">Gender </label>
-				<select
-					name="gender"
-					value={gender}
-					onChange={(e) => handleChange("gender", e.target.value, setGender)}
-				>
-					<option value="" disabled hidden>Select a Gender</option>
-					<option value="male">Male</option>
-					<option value="female">Female</option>
-					<option value="other">Other</option>
-				</select>
-				<br /><br />
+				<div className="form-group">
+					<label htmlFor="gender">Gender </label>
+					<select
+						name="gender"
+						id="gender"
+						value={gender}
+						onChange={(e) => handleChange("gender", e.target.value, setGender)}
+					>
+						<option value="" disabled hidden>Select a Gender</option>
+						<option value="male">Male</option>
+						<option value="female">Female</option>
+						<option value="other">Other</option>
+					</select>
+				</div>
 
-				<label htmlFor="">Email </label>
-				<input
-					type="email"
-					name="email"
-					value={email}
-					onChange={(e) => handleChange("email", e.target.value, setEmail)}
-					onBlur={(e) => handleBlur("email", e.target.value)}
-					style={getInputStyle("email")}
-				/>
-				{touched.email && errors.email && (
-					<div style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>{errors.email}</div>
-				)}
-				<br /><br />
+				<div className="form-group">
+					<label htmlFor="email">Email </label>
+					<input
+						type="email"
+						name="email"
+						id="email"
+						value={email}
+						onChange={(e) => handleChange("email", e.target.value, setEmail)}
+						onBlur={(e) => handleBlur("email", e.target.value)}
+						className={getInputClassName("email")}
+					/>
+					{touched.email && errors.email && (
+						<div className="error-message">{errors.email}</div>
+					)}
+				</div>
 
-				<label htmlFor="">Phone Number </label>
-				<input
-					type="text"
-					name="phone"
-					value={phone}
-					onChange={(e) => handleChange("phone", e.target.value, setPhone)}
-					onBlur={(e) => handleBlur("phone", e.target.value)}
-					style={getInputStyle("phone")}
-				/>
-				{touched.phone && errors.phone && (
-					<div style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>{errors.phone}</div>
-				)}
-				<br /><br />
+				<div className="form-group">
+					<label htmlFor="phone">Phone Number </label>
+					<input
+						type="text"
+						name="phone"
+						id="phone"
+						value={phone}
+						onChange={(e) => handleChange("phone", e.target.value, setPhone)}
+						onBlur={(e) => handleBlur("phone", e.target.value)}
+						className={getInputClassName("phone")}
+					/>
+					{touched.phone && errors.phone && (
+						<div className="error-message">{errors.phone}</div>
+					)}
+				</div>
 
-				<label htmlFor="">Address </label>
-				<textarea
-					rows="4"
-					cols="30"
-					value={address}
-					onChange={(e) => handleChange("address", e.target.value, setAddress)}
-					onBlur={(e) => handleBlur("address", e.target.value)}
-					style={getInputStyle("address")}
-				></textarea>
-				{touched.address && errors.address && (
-					<div style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>{errors.address}</div>
-				)}
-				<br /><br />
+				<div className="form-group">
+					<label htmlFor="address">Address </label>
+					<textarea
+						rows="4"
+						cols="30"
+						id="address"
+						value={address}
+						onChange={(e) => handleChange("address", e.target.value, setAddress)}
+						onBlur={(e) => handleBlur("address", e.target.value)}
+						className={getInputClassName("address")}
+					></textarea>
+					{touched.address && errors.address && (
+						<div className="error-message">{errors.address}</div>
+					)}
+				</div>
 			</form>
 
-			<button type="button" onClick={sendData}>Next</button>
-		</>
+			<div className="button-group">
+				<button type="button" onClick={sendData} className="button-next">Next</button>
+			</div>
+		</div>
 	)
 }
 

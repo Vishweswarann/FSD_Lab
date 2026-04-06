@@ -135,50 +135,44 @@ function AcademicBackground({ handleSubmit, setStepCount }) {
 	}
 
 	return (
-		<>
+		<div className="form-card">
+			<h2>Academic Background</h2>
 			<form onSubmit={submitHandler}>
 
-				<label htmlFor="">Course of study</label>
-
-				<select name="course" ref={course} defaultValue="" onBlur={(e) => handleBlur("course")}>
-					<option value="" disabled hidden >Select a course </option>
-					<option value="be-cse">B.E CSE</option>
-					<option value="be-aids">B.E AIDS</option>
-					<option value="be-ece">B.E ECE</option>
-					<option value="be-civil">B.E CIVIL</option>
-					<option value="be-mech">B.E MECHANICAL</option>
-				</select>
-
-				<div id="courseId" style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>
-
+				<div className="form-group">
+					<label htmlFor="course">Course of study</label>
+					<select name="course" id="course" ref={course} defaultValue="" onBlur={() => handleBlur("course")}>
+						<option value="" disabled hidden >Select a course </option>
+						<option value="be-cse">B.E CSE</option>
+						<option value="be-aids">B.E AIDS</option>
+						<option value="be-ece">B.E ECE</option>
+						<option value="be-civil">B.E CIVIL</option>
+						<option value="be-mech">B.E MECHANICAL</option>
+					</select>
+					<div id="courseId" className="error-message"></div>
 				</div>
 
-				<br /><br />
 
-				<label htmlFor="">School Name</label>
-				<input type="text" name="name" ref={schoolName} onBlur={(e) => handleBlur("schoolName")} />
-				<div id="schoolNameId" style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>
-
+				<div className="form-group">
+					<label htmlFor="schoolName">School Name</label>
+					<input type="text" name="schoolName" id="schoolName" ref={schoolName} onBlur={() => handleBlur("schoolName")} />
+					<div id="schoolNameId" className="error-message"></div>
 				</div>
 
-				<br /><br />
 
-				<label htmlFor="">Total Marks(HSC)</label>
-				<input type="text" name="name" ref={totalMarks} onBlur={(e) => handleBlur("totalMarks")} />
-
-				<div id="totalMarksId" style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>
-
+				<div className="form-group">
+					<label htmlFor="totalMarks">Total Marks(HSC)</label>
+					<input type="text" name="totalMarks" id="totalMarks" ref={totalMarks} onBlur={() => handleBlur("totalMarks")} />
+					<div id="totalMarksId" className="error-message"></div>
 				</div>
 
-				<br /><br />
-				<button type="submit">Submit</button>
-				<div id="submitId" style={{ color: "red", fontSize: "14px", marginTop: "5px" }}>
+				<div id="submitId" className="error-message"></div>
+				<div className="button-group">
+					<button type="button" onClick={() => (setStepCount(1))}>Previous</button>
+					<button type="submit">Submit</button>
 				</div>
 			</form >
-
-			<button type="button" onClick={() => (setStepCount(1))}>Previous</button>
-
-		</>
+		</div>
 	)
 }
 
