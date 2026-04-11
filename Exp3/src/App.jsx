@@ -31,6 +31,8 @@ function App() {
 
 		setDraftPersonalDetails({});
 
+		setStepCount(1);
+
 
 
 

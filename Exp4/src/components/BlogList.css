@@ -1,0 +1,21 @@
+.blog-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.no-posts {
+  text-align: center;
+  color: #7f8c8d;
+  font-size: 1.25rem;
+  padding: 3rem;
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+  .blog-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
